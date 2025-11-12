@@ -48,6 +48,7 @@ public class MobileUtils implements Locators{
         PointerInput finger = new PointerInput(PointerInput.Kind.TOUCH,"finger");
         Sequence swipe = new Sequence(finger,1);
 
+
         swipe.addAction(finger.createPointerMove(Duration.ofMillis(0),PointerInput.Origin.viewport(),
                 width/2,(int)(height*startPoint)));
         swipe.addAction(finger.createPointerDown(PointerInput.MouseButton.LEFT.asArg())); //pressActiion parmagini dokun ve orada tut
