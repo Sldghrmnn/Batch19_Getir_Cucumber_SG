@@ -29,8 +29,6 @@ public class HomePage extends BasePage{
     public List<WebElement> homePageMenuItems;
 
 
-
-
     public Set<String> getHomePageMenuItemNames(){
 
         Set<String> set = new LinkedHashSet<>();
